@@ -88,7 +88,7 @@ meaning 可重建   →  我知道原本為何存在
 | NOTICE.md | Authorship attribution |
 | LKMini.svg | Official logo |
 | PUBLIC_PRIVATE_BOUNDARY.md | Public/private boundary definition |
-| .github/workflows/大管家.yml | CI integrity check |
+| .github/workflows/🎩大管家.yml | CI integrity check |
 | tools/verify_lkmini.py | Verification tool |
 | SHA256SUMS | Hash verification |
 
